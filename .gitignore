@@ -1,0 +1,5 @@
+# compiled programs (rebuilt with go build)
+*.exe
+
+# phase 3: your personal list of seen jobs
+seen.json

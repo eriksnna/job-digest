@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"os"
 
-	"go-project/jobs"
+	"github.com/eriksnna/job-digest/jobs"
 )
 
 func main() {
