@@ -1,6 +1,6 @@
 package jobs
 
-// filter decides which jobs to keep
+// Filter decides which jobs to keep
 type Filter struct {
 	Include   []string // title must have at least one of these
 	Exclude   []string // title must have none of these
